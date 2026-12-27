@@ -21,19 +21,19 @@
   <div class="card">
     <h2>🍯 খাঁটি মধু</h2>
     <p>দাম: ৳___ / কেজি</p>
-    <a class="btn" href="https://wa.me/8801XXXXXXXXX?text=আমি মধু অর্ডার করতে চাই">অর্ডার করুন</a>
+    <a class="btn" href="https://wa.me/8801733118146?text=আমি মধু অর্ডার করতে চাই">অর্ডার করুন</a>
   </div>
   <div class="card">
     <h2>🟤 খেজুরের গুড়</h2>
     <p>দাম: ৳___ / কেজি</p>
-    <a class="btn" href="https://wa.me/8801XXXXXXXXX?text=আমি গুড় অর্ডার করতে চাই">অর্ডার করুন</a>
+    <a class="btn" href="https://wa.me/8801733118146?text=আমি গুড় অর্ডার করতে চাই">অর্ডার করুন</a>
   </div>
   <div class="card">
     <h2>🥛 ঘি</h2>
     <p>দাম: ৳___ / কেজি</p>
-    <a class="btn" href="https://wa.me/8801XXXXXXXXX?text=আমি ঘি অর্ডার করতে চাই">অর্ডার করুন</a>
+    <a class="btn" href="https://wa.me/8801733118146?text=আমি ঘি অর্ডার করতে চাই">অর্ডার করুন</a>
   </div>
 </main>
-<footer><p>যোগাযোগ: 01XXXXXXXXX</p></footer>
+<footer><p>যোগাযোগ: 01733118146</p></footer>
 </body>
 </html>
