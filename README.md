@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>খাঁটি পণ্য বাই রাফি</title>
+<title>খাঁটি পণ্য বাই রাফি</title><meta name="google-site-verification" content="n7FS1mD28qd0chc3Ubcu2KMKFIUkXXvwSfylISZdOdY" />
 <style>
   body{margin:0;font-family:sans-serif;background:#fdf8ee;color:#333;text-align:center}
   header{background:#2e6b34;color:#fff;padding:32px 16px}
